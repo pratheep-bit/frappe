@@ -2,6 +2,11 @@
 	display: flex;
 	align-items: center;
 	padding: 0 15px;
+<<<<<<< HEAD
+=======
+	min-width: 0;
+
+>>>>>>> 45fefbc950 (fix(ui): keep page actions in view when the title is long)
 	.sidebar-toggle-btn {
 		display: flex;
 		margin-right: var(--margin-sm);
